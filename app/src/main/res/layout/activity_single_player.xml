@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SinglePlayerActivity">
+
+    <ImageView
+        android:id="@+id/iv_background_singeplayer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.0"
+        app:srcCompat="@drawable/single_player_activity" />
+
+    <ImageView
+        android:id="@+id/iv_singleplayer_tittle"
+        android:layout_width="341dp"
+        android:layout_height="85dp"
+        android:layout_marginStart="40dp"
+        android:layout_marginEnd="40dp"
+        app:layout_constraintBottom_toBottomOf="@+id/iv_background_singeplayer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.092"
+        app:srcCompat="@drawable/label_single_player" />
+
+    <ImageView
+        android:id="@+id/iv_choose_your"
+        android:layout_width="367dp"
+        android:layout_height="46dp"
+        app:layout_constraintBottom_toBottomOf="@+id/iv_background_singeplayer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.224"
+        app:srcCompat="@drawable/choose_your" />
+
+    <ImageView
+        android:id="@+id/iv_classic"
+        android:layout_width="126dp"
+        android:layout_height="119dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.024"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/iv_background_singeplayer"
+        app:layout_constraintVertical_bias="0.336"
+        app:srcCompat="@drawable/classic" />
+
+    <ImageView
+        android:id="@+id/iv_vs_ai"
+        android:layout_width="126dp"
+        android:layout_height="119dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/iv_background_singeplayer"
+        app:layout_constraintVertical_bias="0.334"
+        app:srcCompat="@drawable/vs_ai" />
+
+    <ImageView
+        android:id="@+id/iv_training"
+        android:layout_width="126dp"
+        android:layout_height="119dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.976"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/iv_background_singeplayer"
+        app:layout_constraintVertical_bias="0.336"
+        app:srcCompat="@drawable/training" />
+
+    <ImageView
+        android:id="@+id/imageView8"
+        android:layout_width="234dp"
+        android:layout_height="41dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.514"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.484"
+        app:srcCompat="@drawable/difficulty" />
+
+    <ImageView
+        android:id="@+id/iv_easy"
+        android:layout_width="137dp"
+        android:layout_height="44dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/iv_background_singeplayer"
+        app:layout_constraintVertical_bias="0.556"
+        app:srcCompat="@drawable/easy" />
+
+    <ImageView
+        android:id="@+id/iv_medium"
+        android:layout_width="135dp"
+        android:layout_height="44dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/iv_background_singeplayer"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.556"
+        app:srcCompat="@drawable/medium" />
+
+    <ImageView
+        android:id="@+id/iv_hard"
+        android:layout_width="136dp"
+        android:layout_height="44dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/iv_background_singeplayer"
+        app:layout_constraintVertical_bias="0.556"
+        app:srcCompat="@drawable/hard" />
+
+    <ImageView
+        android:id="@+id/iv_board_size"
+        android:layout_width="230dp"
+        android:layout_height="47dp"
+        app:layout_constraintBottom_toBottomOf="@+id/iv_background_singeplayer"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/iv_background_singeplayer"
+        app:layout_constraintVertical_bias="0.63"
+        app:srcCompat="@drawable/board_size" />
+
+    <ImageView
+        android:id="@+id/iv_eightxeight"
+        android:layout_width="180dp"
+        android:layout_height="69dp"
+        app:layout_constraintBottom_toBottomOf="@+id/iv_background_singeplayer"
+        app:layout_constraintEnd_toEndOf="@+id/iv_background_singeplayer"
+        app:layout_constraintHorizontal_bias="0.103"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/iv_background_singeplayer"
+        app:layout_constraintVertical_bias="0.729"
+        app:srcCompat="@drawable/eight_eight" />
+
+    <ImageView
+        android:id="@+id/iv_tenxten"
+        android:layout_width="180dp"
+        android:layout_height="69dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.909"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/iv_background_singeplayer"
+        app:layout_constraintVertical_bias="0.73"
+        app:srcCompat="@drawable/ten_ten" />
+
+    <ImageView
+        android:id="@+id/iv_singleplayer_startgame"
+        android:layout_width="262dp"
+        android:layout_height="52dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/iv_background_singeplayer"
+        app:layout_constraintHorizontal_bias="0.496"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/iv_background_singeplayer"
+        app:layout_constraintVertical_bias="0.832"
+        app:srcCompat="@drawable/start_gaming" />
+
+    <ImageView
+        android:id="@+id/iv_back_singeplayer"
+        android:layout_width="212dp"
+        android:layout_height="62dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/iv_background_singeplayer"
+        app:layout_constraintHorizontal_bias="0.496"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/iv_background_singeplayer"
+        app:layout_constraintVertical_bias="0.94"
+        app:srcCompat="@drawable/back" />
+</androidx.constraintlayout.widget.ConstraintLayout>
